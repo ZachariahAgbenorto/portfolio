@@ -1,0 +1,48 @@
+/* Smooth page scrolling */
+body {
+  scroll-behavior: smooth;
+}
+
+/* all h2 elements */
+h2 {
+  color: #00bbff;
+  font-weight: 700;
+}
+
+/* background color for these sections */
+.my_project_section,
+.contact_me_section {
+  background-color: #efefef;
+}
+
+/* Project section */
+/* Hover effect for project cards */
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+
+/* Images in cards in the project section */
+.card-image-top {
+  width: 90%;
+}
+
+/* About me section style */
+.about_me_image {
+  width: 16em;
+  margin: 10px auto;
+}
+
+/* justify my story in the about me section */
+#about_me_story {
+  text-align: justify;
+}
+
+.social_handles i.bi:hover {
+  color: #212529;
+}
+
+/* Size of footer text */
+footer {
+  font-size: 14px;
+}
